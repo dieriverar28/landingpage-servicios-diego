@@ -15,7 +15,7 @@ function Servicios() {
         <EncabezadoSeccion
           id="titulo-servicios"
           titulo="Páginas web con precio a la vista"
-          descripcion="Elige una y te la entrego lista para compartir. Es un pago único: no hay hosting, dominio ni mensualidad que pagar después."
+          descripcion="Elige una y te la entrego lista para compartir. Es un pago único: no hay hosting, dominio ni mensualidad que pagar después, todo es escalable, si en un futuro quieres un dominio este se puede agregar, me avisas, hablamos y hago la gestión."
         />
 
         {/* Un plan por columna; se apilan en pantallas pequeñas */}
