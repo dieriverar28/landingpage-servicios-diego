@@ -15,7 +15,7 @@ function Portada() {
             <h1 className="portada-titulo">Tu negocio en una página web que suma clientes</h1>
             <p className="portada-subtitulo">
               Página informativa + código QR + botón de WhatsApp. Tu cliente escanea, ve qué
-              vendes y te escribe directamente. Desde $20.000, pago único, lista en 3 días.
+              vendes y te escribe directamente. Desde $40.000, pago único, lista en 3 días, dependiendo de la información que proporciones.
             </p>
 
             <div className="portada-botones">

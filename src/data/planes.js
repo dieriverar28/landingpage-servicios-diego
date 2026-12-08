@@ -3,7 +3,7 @@ export const planes = [
   {
     id: 'basica',
     nombre: 'Página básica',
-    precio: '$20.000',
+    precio: '$40.000',
     etiqueta: '',
     destacado: false,
     caracteristicas: [
@@ -11,15 +11,15 @@ export const planes = [
       'Productos y servicios',
       'Código QR listo para imprimir',
       'Publicada gratis, sin costo mensual',
-      'Entrega en 3 días',
+      'Entrega en 3 días aprox',
     ],
     textoBoton: 'Elegir la básica',
-    mensaje: 'Hola, quiero la página básica de $20.000.',
+    mensaje: 'Hola, quiero la página básica de $40.000.',
   },
   {
     id: 'completa',
     nombre: 'Página completa',
-    precio: '$30.000',
+    precio: '$60.000',
     etiqueta: 'La más pedida',
     destacado: true,
     caracteristicas: [
@@ -29,6 +29,6 @@ export const planes = [
       'Pensada para recibir pedidos',
     ],
     textoBoton: 'Elegir la completa',
-    mensaje: 'Hola, quiero la página completa de $30.000.',
+    mensaje: 'Hola, quiero la página completa de $60.000.',
   },
 ]

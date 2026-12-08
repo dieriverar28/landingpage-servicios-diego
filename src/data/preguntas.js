@@ -3,12 +3,12 @@ export const preguntas = [
   {
     pregunta: '¿Tengo que pagar hosting o dominio todos los meses?',
     respuesta:
-      'No. La página se publica en GitHub Pages y Cloudflare, que son gratuitos: no hay mensualidad ni renovación anual. Si algún día quieres un dominio propio (tunegocio.cl), se agrega aparte y se paga directo al proveedor.',
+      'No. La página se publica en Cloudflare, que es un hosting gratuito para paginas no e-commerce: no hay mensualidad ni renovación anual. Si algún día quieres un dominio propio (tunegocio.cl), se agrega aparte y se paga directo al proveedor.',
   },
   {
     pregunta: '¿Cuánto demora?',
     respuesta:
-      '3 días desde que me pasas los textos, precios y fotos de tu negocio. Si tienes todo listo, se puede cerrar antes.',
+      '3 días aprox desde que me pasas los textos, precios y fotos de tu negocio. Si tienes todo listo, se puede cerrar antes.',
   },
   {
     pregunta: '¿Qué necesito enviarte?',
@@ -28,6 +28,6 @@ export const preguntas = [
   {
     pregunta: '¿La página queda a mi nombre?',
     respuesta:
-      'Sí. Se publica en una cuenta gratuita y el enlace es tuyo para compartir en tu local, tus tarjetas y tus redes.',
+      'Sí. Se publica en una cuenta gratuita con tu correo y el enlace es tuyo para compartir en tu local, tus tarjetas y tus redes.',
   },
 ]
