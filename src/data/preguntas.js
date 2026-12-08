@@ -3,7 +3,7 @@ export const preguntas = [
   {
     pregunta: '¿Tengo que pagar hosting o dominio todos los meses?',
     respuesta:
-      'No. La página se publica en Cloudflare, que es un hosting gratuito para paginas no e-commerce: no hay mensualidad ni renovación anual. Si algún día quieres un dominio propio (tunegocio.cl), se agrega aparte y se paga directo al proveedor.',
+      'No. La página se publica/aloja en Cloudflare, que es un hosting gratuito para paginas no e-commerce: no hay mensualidad ni renovación anual. Si algún día quieres un dominio propio (tunegocio.cl), se agrega aparte y se paga directo al proveedor.',
   },
   {
     pregunta: '¿Cuánto demora?',

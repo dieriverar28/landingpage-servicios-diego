@@ -28,7 +28,7 @@ function Servicios() {
         </Row>
 
         <p className="nota-alcance">
-          Se publica en GitHub Pages y Cloudflare: tu página queda en línea sin pagar hosting ni
+          Se aloja en la nube -Cloudflare-: tu página queda en línea sin pagar hosting ni
           dominio. Si más adelante quieres un dominio propio, se puede agregar aparte.
         </p>
 
