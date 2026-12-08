@@ -12,7 +12,7 @@ function Portada() {
         <Row className="gx-md-5 gy-5 align-items-center">
           <Col md={6}>
             <span className="portada-insignia">Páginas web para emprendedores</span>
-            <h1 className="portada-titulo">Tu negocio en una página web que suma clientes</h1>
+            <h1 className="portada-titulo">Presencia web profesional al alcance de cualquier emprendimiento</h1>
             <p className="portada-subtitulo">
               Página informativa + código QR + botón de WhatsApp. Tu cliente escanea, ve qué
               vendes y te escribe directamente. Desde $40.000, pago único, lista en 3 días, dependiendo de la información que proporciones.
